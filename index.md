@@ -19,6 +19,9 @@ Based in Indonesia (UTC+7) and open to remote data analyst and business intellig
 [**Volve Field Production Analytics Dashboard**](https://github.com/resiayukp/volve-field-production-analytics-dashboard)
 A four-page Power BI dashboard on the open Volve dataset: production, injection, water cut and well-level spatial analysis.
 
+[**Volve Field SQL Analysis**](https://github.com/resiayukp/volve-sql-analysis)
+SQL analysis of the same field with CTEs and window functions: two wells produce 84.9% of oil, five of six producers are below 16% of their peak, and the results match the Power BI dashboard exactly.
+
 [**Symptom-Based Illness Classification**](https://github.com/resiayukp/symptom-classification-logistic-regression)
 Eight machine learning models compared on imbalanced data. Class weighting raised COVID recall from 0.52 to 0.95, and Logistic Regression was chosen as the simplest option that matched the best.
 
