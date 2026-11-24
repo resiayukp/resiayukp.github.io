@@ -26,6 +26,22 @@ permalink: /projects/
 ![Executive Summary](/assets/img/volve-executive-summary.PNG)
 
 
+## Volve Field SQL Analysis
+
+**Tools:** SQL (SQLite), Python, pandas · **Code:** [GitHub repository](https://github.com/resiayukp/volve-sql-analysis)
+
+**Problem.** Check that the dashboard's numbers are right, and answer the questions it raises directly in SQL: which wells carry the field, which are declining, where water cut is rising and how injection relates to production.
+
+**What I did.** Loaded 15,634 daily records from 7 wells of the same Volve dataset into a database and wrote queries with CTEs, window functions (LAG, RANK, ROW_NUMBER, running and moving aggregates), conditional aggregation and reusable views. They cover data quality, production KPIs, decline and water cut, injection, and reconciliation with the dashboard.
+
+**Findings.** 
+Two wells produced 84.9% of field oil. Yearly oil peaked in 2009 at 2,684,392 Sm3 and fell 37% and 50% in the next two years.
+Five of six producers are below 16% of their peak month in their latest producing month, and the three largest wells ran 85% to 97% water cut over their last three producing months.
+Total injection was about 1.2 times the produced liquid. Only two wells (F-4 and F-5) recorded injection volume, although the dashboard's well labels count three injectors.
+SQL totals matched the Power BI dashboard exactly for oil, gas, water and water injection.
+Data quality. Found four negative water readings (0.0035% of water volume), kept and flagged them, and found gaps of up to 85 days in two wells. A grouping error that hid months of a well converted from injector to producer was found and fixed.
+
+
 ## Symptom-Based Illness Classification
 
 **Tools:** Python, pandas, scikit-learn, XGBoost · **Code:** [GitHub repository](https://github.com/resiayukp/symptom-classification-logistic-regression)
